@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: #e2e8f0;
+  background-color: #020617;
+}
+
+.glass-panel {
+  @apply bg-cyber-panel/80 border border-cyber-border rounded-2xl backdrop-blur;
+}

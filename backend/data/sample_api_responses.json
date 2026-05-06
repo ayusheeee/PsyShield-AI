@@ -1,0 +1,26 @@
+{
+  "analysis_response": {
+    "id": 12,
+    "message": "URGENT: Verify your account immediately to avoid suspension.",
+    "risk_label": "High Risk",
+    "risk_score": 0.82,
+    "explanation": "This message appears to use urgency, fear manipulation, authority pressure to influence impulsive behavior and reduce scrutiny.",
+    "tactic_scores": {
+      "urgency": 1.0,
+      "fear_manipulation": 0.75,
+      "authority_pressure": 0.75,
+      "reward_bait": 0.0,
+      "scarcity_tactics": 0.5,
+      "trust_exploitation": 0.5
+    },
+    "created_at": "2026-05-07T00:00:00.000000"
+  },
+  "auth_response": {
+    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.placeholder",
+    "token_type": "bearer"
+  },
+  "simulation_response": {
+    "simulated_message": "[Scenario: employee credential harvesting] Security Alert from IT Admin: We detected unusual login activity. Confirm your account immediately at http://security-verification-portal.example.",
+    "safety_note": "Training simulation only. Do not use this for malicious activity."
+  }
+}

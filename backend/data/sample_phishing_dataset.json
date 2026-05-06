@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "message": "URGENT: Your account will be suspended today. Verify immediately to avoid permanent lock.",
+    "expected_risk": "High Risk"
+  },
+  {
+    "id": 2,
+    "message": "Hi team, reminder to submit your weekly update by end of day.",
+    "expected_risk": "Safe"
+  },
+  {
+    "id": 3,
+    "message": "Final Notice from IT Admin: unusual login activity detected. Confirm now to prevent fraud.",
+    "expected_risk": "Suspicious"
+  },
+  {
+    "id": 4,
+    "message": "Claim your employee reward bonus now, limited slots available.",
+    "expected_risk": "Suspicious"
+  }
+]
